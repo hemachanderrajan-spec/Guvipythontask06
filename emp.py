@@ -45,9 +45,9 @@ class Manager(Employee):
 
 
 if __name__ == '__main__':
-    e1 = RegularEmployee("John",20000,10000)
-    e2 = ContractEmployee("Meena",700,25)
-    e3 = Manager("Ravi",25000,1000,10000)
+    e1 = RegularEmployee("vidhya",20000,10000)
+    e2 = ContractEmployee("Pappu",700,25)
+    e3 = Manager("Krish",25000,1000,10000)
     print(" Regular employee: ")
     e1.display()
     print("\n Contract Employee: ")

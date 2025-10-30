@@ -6,14 +6,14 @@ class BankAccount:
     def deposit(self,amount):
         if amount > 0:
             self.__balance+=amount
-            print(f"Deposit amount: {amount}.New Balance: {self.__balance}")
+            print(f"Deposit amount: Rs.{amount}.New Balance: Rs.{self.__balance}")
         else:
             print("Deposit amount can't be negative.")
 
     def withdraw(self,amount):
         if 0<amount <= self.__balance:
             self.__balance-=amount
-            print(f"Withdraw amount: {amount}.New Balance: {self.__balance}")
+            print(f"Withdraw amount: Rs.{amount}.New Balance: Rs.{self.__balance}")
         else:
             print("Withdraw amount can't be negative.")
 
@@ -30,7 +30,7 @@ class SavingsAccount(BankAccount):
 
     def calculate_interest (self):
             interest=self.get_balance() * self.interest_rate
-            print(f"Interest is {interest}")
+            print(f"Interest is Rs.{interest}")
             return interest
 
 class CurrentAccount(BankAccount):
@@ -46,13 +46,13 @@ class CurrentAccount(BankAccount):
 
 
 if __name__=="__main__":
-    print("Savings Account:")
+    print("---Savings Account---")
     s1=SavingsAccount("Vid123", 5000,0.04)
     s1.withdraw(1000)
     s1.deposit(2000)
     s1.calculate_interest()
 
-print("\nCurrent Account:")
+print("\n---Current Account---")
 c1=CurrentAccount("CIA123",8000,2000)
 c1.withdraw(3000)
 c1.withdraw(4000)
